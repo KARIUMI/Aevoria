@@ -1,0 +1,9 @@
+AGENTS.md
+.local_notes/
+local.properties
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+.DS_Store
